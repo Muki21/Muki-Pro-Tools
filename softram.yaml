@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.5.0.schema.json
+
+PackageIdentifier: Muki21.SoftRamDisk
+PackageVersion: 1.0.0
+PackageName: Muki Pro RAM Disk
+Publisher: Muki21
+License: MIT
+ShortDescription: Automatska instalacija SoftPerfect RAM Diska (R: 2GB, 16k cluster) za CS2 i Rocket League.
+Installers:
+  - Architecture: x64
+    InstallerType: portable
+    InstallerUrl: https://raw.githubusercontent.com/Muki21/Muki-Pro-Tools/refs/heads/main/SoftRamDownloadAndSetup.ps1
+    InstallerSha256: AB58EB01DE706099F2B25A1EBC0D126C56A440AF124752EECE4EA9245417FF43
+    Commands:
+      - muki-ramdisk
